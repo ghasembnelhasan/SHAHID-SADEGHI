@@ -1,42 +1,1185 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b1220">
-  <title>حلقه قاسم ابن الحسن | حلقه قاسم ابن الحسن</title>
-  <style>
-:root{--bg:#0b1220;--panel:#121d31;--panel2:#182740;--gold:#e6bd72;--cream:#f7f1e5;--muted:#b9c5d6;--line:rgba(230,189,114,.22)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at top,#1b3150 0%,var(--bg) 58%);color:var(--cream);line-height:1.9;min-height:100vh}
-a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}.topbar{padding:22px 0;border-bottom:1px solid var(--line)}.brand{color:var(--gold);font-weight:bold;letter-spacing:.3px}.hero{padding:76px 0 58px;text-align:center}.eyebrow{color:var(--gold);font-size:.92rem;letter-spacing:1px}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.5;margin:12px 0}.hero p{max-width:680px;margin:0 auto 28px;color:var(--muted);font-size:1.05rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 27px;border-radius:12px;background:linear-gradient(135deg,#f0d49c,#d6a94e);color:#1b1b1b;font-weight:bold;border:0;transition:.2s;box-shadow:0 8px 24px #0004}.btn:hover{transform:translateY(-3px);filter:brightness(1.06)}.btn.secondary{background:transparent;color:var(--gold);border:1px solid var(--gold);box-shadow:none}
-.section{padding:28px 0 70px}.section-title{text-align:center;margin-bottom:28px}.section-title h2{font-size:1.7rem;margin:0}.section-title p{color:var(--muted);margin:5px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 15px 35px #0003}.card .symbol{font-size:1.8rem;color:var(--gold)}.card h3{margin:7px 0;color:var(--cream)}.card p{color:var(--muted);margin:0 0 17px}.meta{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}.tag{padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold);font-size:.9rem}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:28px}.gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}.gallery img{display:block;width:100%;height:230px;object-fit:cover;background:#25344a}.gallery figcaption{padding:9px 12px;color:var(--muted);font-size:.9rem}
-.notice{border-right:3px solid var(--gold);padding:12px 16px;background:#ffffff08;border-radius:10px;color:var(--muted);margin:22px 0}.back{display:inline-block;color:var(--gold);margin:18px 0}.footer{border-top:1px solid var(--line);padding:20px 0;text-align:center;color:var(--muted);font-size:.9rem}
-@media(max-width:600px){.hero{padding:52px 0 38px}.card{padding:19px}.gallery img{height:200px}}
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081426">
+<title>آرشیو هیئت ام‌المهدی</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --bg:#07101f;
+    --panel:#101f36;
+    --panel2:#142945;
+    --blue:#168bff;
+    --light:#65bdff;
+    --gold:#d9ad55;
+    --gold-light:#ffe2a0;
+    --text:#f1f7ff;
+    --muted:#9eb4d1;
+    --border:rgba(100,175,255,.2);
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Vazirmatn',Tahoma,sans-serif;
+}
+
+body {
+    min-height:100vh;
+    color:var(--text);
+    background:
+    radial-gradient(ellipse at 10% 5%,#123a67 0%,transparent 35%),
+    radial-gradient(ellipse at 90% 50%,#10284b 0%,transparent 35%),
+    var(--bg);
+}
+
+button,input,textarea,select {
+    font:inherit;
+}
+
+button { cursor:pointer; }
+
+header {
+    height:76px;
+    padding:0 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:10;
+    background:#081426ed;
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--border);
+}
+
+.logo {
+    font-size:19px;
+    font-weight:900;
+    background:linear-gradient(90deg,#fff0bd,#d9ad55,#fff0bd);
+    background-clip:text;
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.menu-btn {
+    background:none;
+    border:0;
+    color:white;
+    font-size:29px;
+}
+
+.container {
+    max-width:1150px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+.sidebar {
+    position:fixed;
+    top:0;
+    right:-310px;
+    width:290px;
+    height:100%;
+    padding:25px;
+    background:#0c1a30;
+    border-left:1px solid var(--border);
+    z-index:30;
+    transition:.35s;
+    box-shadow:-10px 0 40px #0008;
+}
+
+.sidebar.open { right:0; }
+
+.sidebar h2 {
+    color:var(--gold-light);
+    margin:40px 0 25px;
+}
+
+.sidebar button {
+    display:block;
+    width:100%;
+    padding:15px;
+    margin-bottom:12px;
+    background:#142a48;
+    border:1px solid var(--border);
+    border-radius:12px;
+    color:white;
+    text-align:right;
+    transition:.2s;
+}
+
+.sidebar button:hover {
+    background:#1b4d80;
+    border-color:var(--gold);
+    transform:translateX(-4px);
+}
+
+.close {
+    float:left;
+    font-size:27px;
+    cursor:pointer;
+}
+
+.overlay {
+    display:none;
+    position:fixed;
+    inset:0;
+    background:#000a;
+    z-index:20;
+}
+
+.overlay.show { display:block; }
+
+.hero {
+    position:relative;
+    overflow:hidden;
+    padding:65px 20px;
+    text-align:center;
+    border:1px solid #d9ad5545;
+    border-radius:25px;
+    background:linear-gradient(135deg,#123b6c,#102544 65%,#0d1b32);
+    box-shadow:0 15px 50px #001a38;
+    margin-bottom:35px;
+}
+
+.hero:before {
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    background:#168bff;
+    filter:blur(110px);
+    opacity:.35;
+    top:-100px;
+    right:-70px;
+}
+
+.hero-label {
+    position:relative;
+    display:inline-block;
+    padding:8px 18px;
+    margin-bottom:20px;
+    background:#ffffff17;
+    border:1px solid #d9ad5580;
+    border-radius:30px;
+    color:var(--gold-light);
+    font-size:12px;
+}
+
+.hero h1 {
+    position:relative;
+    font-size:clamp(25px,4vw,37px);
+    font-weight:900;
+    background:linear-gradient(90deg,#fff0bd,#d9ad55,#ffffff);
+    background-clip:text;
+    -webkit-background-clip:text;
+    color:transparent;
+    margin-bottom:17px;
+}
+
+.hero p {
+    position:relative;
+    color:#c4dcf8;
+    line-height:2.2;
+}
+
+.section-title {
+    color:var(--gold-light);
+    font-size:22px;
+    font-weight:800;
+    margin:30px 0 20px;
+}
+
+.search {
+    width:100%;
+    padding:15px 18px;
+    background:#10223c;
+    border:1px solid var(--border);
+    border-radius:13px;
+    color:white;
+    outline:none;
+    margin-bottom:15px;
+}
+
+.search:focus {
+    border-color:var(--gold);
+    box-shadow:0 0 15px #d9ad5535;
+}
+
+.categories {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+
+.category {
+    position:relative;
+    overflow:hidden;
+    padding:27px 22px;
+    min-height:170px;
+    background:linear-gradient(145deg,#172e4c,#0d1c32);
+    border:1px solid var(--border);
+    border-radius:19px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.category:hover {
+    transform:translateY(-7px);
+    border-color:var(--gold);
+    box-shadow:0 12px 30px #d9ad5530;
+}
+
+.category-icon {
+    font-size:37px;
+    margin-bottom:15px;
+}
+
+.category h3 {
+    font-size:19px;
+    margin-bottom:9px;
+}
+
+.category p {
+    color:var(--muted);
+    font-size:13px;
+}
+
+.category:after {
+    content:"";
+    position:absolute;
+    width:110px;
+    height:110px;
+    background:var(--gold);
+    filter:blur(75px);
+    opacity:.2;
+    left:-40px;
+    bottom:-50px;
+}
+
+.files {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:20px;
+}
+
+.file-card {
+    background:linear-gradient(145deg,#152b47,#0d1b30);
+    border:1px solid var(--border);
+    border-radius:17px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.file-card:hover {
+    transform:translateY(-5px);
+    border-color:var(--gold);
+}
+
+.file-card img {
+    width:100%;
+    height:175px;
+    object-fit:cover;
+    background:#172d48;
+}
+
+.file-info { padding:17px; }
+
+.file-title-row {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    margin-bottom:10px;
+}
+
+.file-title-row h3 {
+    margin:0;
+    min-width:0;
+    flex:1;
+    overflow-wrap:anywhere;
+}
+
+.file-menu-wrap {
+    position:relative;
+    flex-shrink:0;
+}
+
+.more-btn {
+    width:34px;
+    height:34px;
+    border:1px solid var(--border);
+    border-radius:9px;
+    background:#203b5c;
+    color:white;
+    font-size:23px;
+    line-height:1;
+}
+
+.more-btn:hover { background:#31577f; }
+
+.file-menu {
+    display:none;
+    position:absolute;
+    top:calc(100% + 6px);
+    left:0;
+    z-index:8;
+    min-width:125px;
+    padding:5px;
+    background:#0c1a30;
+    border:1px solid var(--border);
+    border-radius:10px;
+    box-shadow:0 8px 22px #0008;
+}
+
+.file-menu.show { display:block; }
+
+.file-menu button {
+    width:100%;
+    padding:9px 12px;
+    border:0;
+    border-radius:7px;
+    background:#963b50;
+    color:white;
+    text-align:right;
+    white-space:nowrap;
+}
+
+.file-menu button:hover { background:#b84b63; }
+
+.file-info h3 {
+    margin-bottom:10px;
+    overflow-wrap:anywhere;
+}
+
+.file-info p {
+    font-size:13px;
+    line-height:2;
+    color:var(--muted);
+    overflow-wrap:anywhere;
+}
+
+.file-date {
+    color:var(--gold-light);
+    font-size:11px;
+    margin-top:10px;
+}
+
+.actions {
+    display:flex;
+    gap:9px;
+    margin-top:16px;
+}
+
+.actions a,.actions button {
+    flex:1;
+    padding:10px 5px;
+    border:0;
+    border-radius:9px;
+    text-align:center;
+    text-decoration:none;
+    font-size:12px;
+}
+
+.download {
+    background:#147ce0;
+    color:white;
+}
+
+.delete {
+    background:#963b50;
+    color:white;
+}
+
+.back {
+    background:#18395d;
+    border:1px solid var(--border);
+    color:white;
+    padding:12px 20px;
+    border-radius:10px;
+}
+
+.empty {
+    color:var(--muted);
+    text-align:center;
+    padding:35px 10px;
+    background:#11233b;
+    border:1px dashed #3b5879;
+    border-radius:14px;
+    grid-column:1/-1;
+}
+
+.modal {
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:50;
+    background:#000c;
+    justify-content:center;
+    align-items:center;
+    padding:15px;
+}
+
+.modal.show { display:flex; }
+
+.modal-box {
+    width:100%;
+    max-width:460px;
+    max-height:90vh;
+    overflow-y:auto;
+    padding:27px;
+    background:#10213a;
+    border:1px solid #d9ad5580;
+    border-radius:20px;
+    box-shadow:0 20px 70px #0009;
+}
+
+.modal-box h2 {
+    color:var(--gold-light);
+    margin-bottom:22px;
+}
+
+
+
+.image-lightbox {
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:100;
+    background:rgba(0,0,0,.96);
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+.image-lightbox.show { display:flex; }
+.image-lightbox img {
+    display:block;
+    max-width:100%;
+    max-height:100%;
+    width:auto;
+    height:auto;
+    object-fit:contain;
+}
+.image-lightbox-close {
+    position:absolute;
+    top:14px;
+    left:18px;
+    width:44px;
+    height:44px;
+    border:1px solid #ffffff55;
+    border-radius:50%;
+    background:#18283d;
+    color:#fff;
+    font-size:28px;
+    line-height:1;
+    cursor:pointer;
+}
+
+.detail-modal-box { max-width:900px; }
+.detail-description { color:#c6dcf6; line-height:2; white-space:pre-wrap; overflow-wrap:anywhere; margin:12px 0; }
+.detail-date { color:var(--gold-light); font-size:12px; margin:10px 0 18px; }
+.detail-media-count { grid-column:1 / -1; color:var(--gold-light); font-size:13px; margin-bottom:2px; }
+.detail-media-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:18px; }
+.detail-media-item { min-width:0; padding:10px; background:#09172a; border:1px solid var(--border); border-radius:12px; }
+.detail-media-item img, .detail-media-item video { display:block; width:100%; max-height:420px; object-fit:contain; border-radius:8px; background:#000; }
+.detail-media-name { color:var(--muted); font-size:12px; overflow-wrap:anywhere; margin-top:8px; }
+.detail-empty { color:var(--muted); padding:18px; background:#09172a; border:1px dashed #3b5879; border-radius:12px; text-align:center; }
+
+.modal-box label {
+    font-size:13px;
+    color:#c6dcf6;
+}
+
+.modal-box input,
+.modal-box textarea,
+.modal-box select {
+    width:100%;
+    padding:13px;
+    margin:9px 0 17px;
+    background:#09172a;
+    border:1px solid #304a69;
+    border-radius:10px;
+    color:white;
+    outline:none;
+}
+
+.modal-box textarea {
+    min-height:90px;
+    resize:vertical;
+}
+
+.primary {
+    width:100%;
+    padding:14px;
+    border:0;
+    border-radius:10px;
+    background:linear-gradient(100deg,#a87927,#e6bd68,#a87927);
+    color:#101827;
+    font-weight:900;
+    margin-top:10px;
+}
+
+.cancel {
+    background:#34445c;
+    color:white;
+}
+
+#message,#uploadMessage {
+    color:#ffaaaa;
+    font-size:13px;
+    margin-top:12px;
+}
+
+.hidden { display:none!important; }
+
+footer {
+    margin-top:55px;
+    padding:30px;
+    text-align:center;
+    color:#d5b66e;
+    border-top:1px solid var(--border);
+    font-size:13px;
+    line-height:2;
+}
+
+@media(max-width:600px) {
+    header { padding:0 16px; }
+    .logo { font-size:15px; }
+    .hero { padding:45px 15px; }
+    .container { padding:20px 14px; }
+}
 </style>
 </head>
+
 <body>
 
-<header class="topbar"><div class="wrap"><span class="brand">حلقه قاسم ابن الحسن</span></div></header>
-<main class="wrap">
-  <section class="hero">
-    <div class="eyebrow">به پایگاه همراهان حلقه خوش آمدید</div>
-    <h1>به سایت حلقه‌ی قاسم ابن الحسن خوش آمدید</h1>
-    <p>اینجا می‌توانید رویدادها، برنامه‌ها و خاطرات فعالیت‌های حلقه را دنبال کنید و عکس‌های برنامه‌ها را ببینید.</p>
-    <a class="btn" href="events.html">ورود به بخش رویدادها</a>
-  </section>
-  <section class="section">
-    <div class="section-title"><h2>در این سایت چه می‌بینید؟</h2><p>مروری بر بخش‌های اصلی</p></div>
-    <div class="grid">
-      <article class="card"><div class="symbol">✦</div><h3>رویدادهای حلقه</h3><p>فهرستی از برنامه‌ها و مناسبت‌های مهم حلقه.</p><a class="btn secondary" href="events.html">مشاهده رویدادها</a></article>
-      <article class="card"><div class="symbol">▧</div><h3>آرشیو تصاویر</h3><p>ثبت خاطرات برنامه‌ها در قالب مجموعه‌ای از تصاویر.</p><a class="btn secondary" href="اردوی ناظم.html">دیدن تصاویر اردو</a></article>
-      <article class="card"><div class="symbol">♥</div><h3>خاطرات جمعی</h3><p>مروری بر لحظه‌ها و تجربه‌هایی که در کنار هم ساخته‌ایم.</p></article>
-    </div>
-  </section>
+<header>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <div class="logo">✦ آرشیو هیئت ام‌المهدی</div>
+</header>
+
+<div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+<nav class="sidebar" id="sidebar">
+    <span class="close" onclick="toggleMenu()">×</span>
+    <h2>منو</h2>
+    <button onclick="home()">⌂ صفحه اصلی</button>
+    <button onclick="showCategories()">▦ دسته‌بندی‌ها</button>
+    <button onclick="openPassword()">⬆ آپلود فایل</button>
+    <button onclick="addCategory()">＋ دسته‌بندی جدید</button>
+</nav>
+
+<main class="container">
+
+<section class="hero" id="hero">
+    <div class="hero-label">✦ مرکز اسناد و فایل‌های هیئت ✦</div>
+    <h1>آرشیو دیجیتال هیئت ام‌المهدی</h1>
+    <p>
+        به مرکز آرشیو هیئت خوش آمدید.
+        <br>
+        تمام تصاویر، اسناد و فایل‌های خود را در دسته‌بندی‌های مختلف پیدا کنید.
+    </p>
+</section>
+
+<section id="categorySection">
+    <input class="search" id="search"
+    placeholder="🔎 جستجو در دسته‌بندی‌ها..."
+    oninput="renderCategories()">
+
+    <h2 class="section-title">✦ دسته‌بندی‌های آرشیو</h2>
+    <div class="categories" id="categories"></div>
+</section>
+
+<section id="fileSection" class="hidden">
+    <button class="back" onclick="showCategories()">← بازگشت به دسته‌بندی‌ها</button>
+    <h2 class="section-title" id="categoryTitle"></h2>
+    <input class="search" id="fileSearch"
+    placeholder="🔎 جستجو در فایل‌ها..."
+    oninput="renderFiles()">
+    <div class="files" id="files"></div>
+</section>
+
 </main>
-<footer class="footer">حلقه‌ی قاسم ابن الحسن</footer>
+
+<footer>
+    ✦ آرشیو دیجیتال هیئت ام‌المهدی ✦
+    <br>
+    طراحی و توسعه اختصاصی
+</footer>
+
+<div class="modal" id="passwordModal">
+    <div class="modal-box">
+        <h2>🔐 ورود به مدیریت آرشیو</h2>
+        <input type="password" id="password"
+        placeholder="رمز چهار رقمی" maxlength="4"
+        inputmode="numeric">
+        <p id="message"></p>
+        <button class="primary" onclick="checkPassword()">ورود به مدیریت</button>
+        <button class="primary cancel" onclick="closeModal('passwordModal')">انصراف</button>
+    </div>
+</div>
+
+<div class="modal" id="uploadModal">
+    <div class="modal-box">
+        <h2>⬆ ثبت فایل جدید</h2>
+
+        <label>دسته‌بندی فایل</label>
+        <select id="uploadCategory"></select>
+
+        <label>عنوان فایل</label>
+        <input id="fileName" placeholder="عنوان فایل">
+
+        <label>توضیحات فایل</label>
+        <textarea id="description" placeholder="توضیحات مربوط به فایل..."></textarea>
+
+        <label>انتخاب عکس‌ها و ویدئوها (امکان انتخاب چند فایل)</label>
+        <input type="file" id="documentInput" accept="image/*,video/*" multiple>
+
+        <button class="primary" onclick="uploadFile()">ثبت و ذخیره فایل</button>
+        <button class="primary cancel" onclick="closeModal('uploadModal')">انصراف</button>
+        <p id="uploadMessage"></p>
+    </div>
+</div>
+
+<div class="modal" id="deletePasswordModal">
+    <div class="modal-box">
+        <h2>🔐 تأیید حذف فایل</h2>
+        <p>برای حذف این مورد، رمز مدیریت را وارد کنید.</p>
+        <input type="password" id="deletePassword"
+        placeholder="رمز مدیریت" maxlength="4" inputmode="numeric">
+        <p id="deleteMessage"></p>
+        <button class="primary" onclick="confirmDeleteFile()">تأیید و حذف</button>
+        <button class="primary cancel" onclick="cancelDeleteFile()">انصراف</button>
+    </div>
+</div>
+
+
+<div class="image-lightbox" id="imageLightbox" onclick="closeImageLightbox()">
+    <button class="image-lightbox-close" type="button" aria-label="بستن"
+        onclick="event.stopPropagation(); closeImageLightbox()">×</button>
+    <img id="lightboxImage" alt="نمایش تصویر بزرگ"
+        onclick="event.stopPropagation()">
+</div>
+
+<div class="modal" id="fileDetailsModal">
+    <div class="modal-box detail-modal-box">
+        <h2 id="detailTitle">جزئیات فایل</h2>
+        <div id="detailDescription" class="detail-description"></div>
+        <div id="detailDate" class="detail-date"></div>
+        <div id="detailMedia" class="detail-media-grid"></div>
+        <button class="primary cancel" onclick="closeModal('fileDetailsModal')">بستن</button>
+    </div>
+</div>
+
+<div class="modal" id="categoryModal">
+    <div class="modal-box">
+        <h2>＋ دسته‌بندی جدید</h2>
+        <input id="newCategory" placeholder="نام دسته‌بندی جدید">
+        <button class="primary" onclick="saveCategory()">ایجاد دسته‌بندی</button>
+        <button class="primary cancel" onclick="closeModal('categoryModal')">انصراف</button>
+    </div>
+</div>
+
+<script>
+const PASSWORD = "1324";
+
+const defaultCategories = [
+    {name:"هیئت ام‌المهدی",icon:"🌙"},
+    {name:"حلقه‌ها",icon:"📚"},
+    {name:"اردوها",icon:"🏕️"}
+];
+
+let categories = JSON.parse(localStorage.getItem("archiveCategories") || "null") || defaultCategories;
+let currentCategory = "";
+let pendingDeleteId = null;
+let passwordAction = "upload";
+let db;
+
+const request = indexedDB.open("OmmolMahdiArchive",1);
+
+request.onupgradeneeded = function(event) {
+    db = event.target.result;
+    if(!db.objectStoreNames.contains("files")) {
+        db.createObjectStore("files",{
+            keyPath:"id",
+            autoIncrement:true
+        });
+    }
+};
+
+request.onsuccess = function(event) {
+    db = event.target.result;
+    renderCategories();
+};
+
+request.onerror = function() {
+    alert("فضای ذخیره‌سازی مرورگر در دسترس نیست.");
+};
+
+function saveCategories() {
+    localStorage.setItem("archiveCategories",JSON.stringify(categories));
+}
+
+function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("open");
+    document.getElementById("overlay").classList.toggle("show");
+}
+
+function closeMenu() {
+    document.getElementById("sidebar").classList.remove("open");
+    document.getElementById("overlay").classList.remove("show");
+}
+
+document.addEventListener("click", function() {
+    document.querySelectorAll(".file-menu.show").forEach(menu => menu.classList.remove("show"));
+});
+
+function closeModal(id) {
+    document.getElementById(id).classList.remove("show");
+}
+
+function home() {
+    closeMenu();
+    showCategories();
+}
+
+function showCategories() {
+    closeMenu();
+    document.getElementById("hero").classList.remove("hidden");
+    document.getElementById("categorySection").classList.remove("hidden");
+    document.getElementById("fileSection").classList.add("hidden");
+    renderCategories();
+}
+
+function renderCategories() {
+    const box = document.getElementById("categories");
+    const search = document.getElementById("search").value.trim();
+    box.innerHTML = "";
+
+    const filtered = categories.filter(c => c.name.includes(search));
+
+    if(!filtered.length) {
+        box.innerHTML = '<div class="empty">دسته‌بندی‌ای پیدا نشد.</div>';
+        return;
+    }
+
+    filtered.forEach(category => {
+        const card = document.createElement("div");
+        card.className = "category";
+
+        const icon = document.createElement("div");
+        icon.className = "category-icon";
+        icon.textContent = category.icon || "📁";
+
+        const title = document.createElement("h3");
+        title.textContent = category.name;
+
+        const desc = document.createElement("p");
+        desc.textContent = "مشاهده فایل‌ها و مستندات این بخش ←";
+
+        card.append(icon,title,desc);
+        card.onclick = () => openCategory(category.name);
+        box.appendChild(card);
+    });
+}
+
+function openCategory(category) {
+    currentCategory = category;
+    document.getElementById("hero").classList.add("hidden");
+    document.getElementById("categorySection").classList.add("hidden");
+    document.getElementById("fileSection").classList.remove("hidden");
+    document.getElementById("categoryTitle").textContent = "📁 " + category;
+    document.getElementById("fileSearch").value = "";
+    renderFiles();
+}
+
+function getAllFiles(callback) {
+    const tx = db.transaction("files","readonly");
+    const req = tx.objectStore("files").getAll();
+    req.onsuccess = () => callback(req.result);
+}
+
+function renderFiles() {
+    if(!db) return;
+
+    const box = document.getElementById("files");
+    const search = document.getElementById("fileSearch").value.trim();
+    box.innerHTML = "";
+
+    getAllFiles(data => {
+        box.innerHTML = "";
+
+        const filtered = data.filter(f =>
+            f.category === currentCategory &&
+            ((f.name || "").includes(search) || (f.description || "").includes(search))
+        );
+
+        if(!filtered.length) {
+            box.innerHTML = '<div class="empty">هنوز فایلی در این دسته‌بندی ثبت نشده است.</div>';
+            return;
+        }
+
+        filtered.forEach(file => {
+            const card = document.createElement("div");
+            card.className = "file-card";
+             card.style.cursor = "pointer";
+             card.onclick = () => openFileDetails(file.id);
+
+            const info = document.createElement("div");
+            info.className = "file-info";
+
+            const title = document.createElement("h3");
+            title.textContent = file.name || "بدون عنوان";
+
+            const titleRow = document.createElement("div");
+            titleRow.className = "file-title-row";
+
+            const desc = document.createElement("p");
+            desc.textContent = file.description || "";
+
+            const menuWrap = document.createElement("div");
+            menuWrap.className = "file-menu-wrap";
+
+            const more = document.createElement("button");
+            more.className = "more-btn";
+            more.type = "button";
+            more.textContent = "⋮";
+            more.setAttribute("aria-label", "گزینه‌های فایل");
+
+            const menu = document.createElement("div");
+            menu.className = "file-menu";
+
+            const del = document.createElement("button");
+            del.type = "button";
+            del.textContent = "حذف فایل";
+            del.onclick = (event) => {
+                event.stopPropagation();
+                menu.classList.remove("show");
+                requestDeleteFile(file.id);
+            };
+
+            more.onclick = (event) => {
+                event.stopPropagation();
+                document.querySelectorAll(".file-menu.show").forEach(openMenu => {
+                    if(openMenu !== menu) openMenu.classList.remove("show");
+                });
+                menu.classList.toggle("show");
+            };
+
+            menu.appendChild(del);
+            menuWrap.append(more, menu);
+
+            titleRow.append(title, menuWrap);
+            info.append(titleRow, desc);
+            card.append(info);
+            box.appendChild(card);
+        });
+    });
+}
+
+function openImageLightbox(src) {
+    const lightbox = document.getElementById("imageLightbox");
+    const image = document.getElementById("lightboxImage");
+    image.src = src;
+    lightbox.classList.add("show");
+}
+
+function closeImageLightbox() {
+    const lightbox = document.getElementById("imageLightbox");
+    const image = document.getElementById("lightboxImage");
+    lightbox.classList.remove("show");
+    image.src = "";
+}
+
+function openFileDetails(id) {
+    if(!db) return;
+
+    const tx = db.transaction("files","readonly");
+    const req = tx.objectStore("files").get(id);
+
+    req.onsuccess = () => {
+        const file = req.result;
+        if(!file) return;
+
+        document.getElementById("detailTitle").textContent = file.name || "بدون عنوان";
+        document.getElementById("detailDescription").textContent =
+            file.description || "توضیحاتی برای این فایل ثبت نشده است.";
+        document.getElementById("detailDate").textContent =
+            "تاریخ ثبت: " + (file.date || "نامشخص");
+
+        const mediaBox = document.getElementById("detailMedia");
+        mediaBox.replaceChildren();
+
+        // همه پیوست‌ها را با پشتیبانی از ساختارهای مختلف داده نمایش بده.
+        let rawAttachments = file.files ?? file.attachments ?? file.media ?? [];
+        if (rawAttachments instanceof Blob) rawAttachments = [rawAttachments];
+        else if (!Array.isArray(rawAttachments)) {
+            rawAttachments = (rawAttachments && typeof rawAttachments === "object")
+                ? Object.values(rawAttachments)
+                : [];
+        }
+
+        if (!rawAttachments.length) {
+            const legacyItems = [file.image, file.photo, file.video, file.blob, file.file]
+                .filter(Boolean);
+            rawAttachments = legacyItems;
+        }
+
+        const attachments = rawAttachments.map((attachment) => {
+            if (attachment instanceof Blob) {
+                return { blob: attachment, name: attachment.name || "", type: attachment.type || "" };
+            }
+            if (!attachment || typeof attachment !== "object") return null;
+
+            const blob = attachment.blob || attachment.file || attachment.data || attachment.content;
+            if (blob instanceof Blob) {
+                return {
+                    blob,
+                    name: attachment.name || blob.name || "",
+                    type: attachment.type || blob.type || ""
+                };
+            }
+
+            if (typeof attachment.url === "string" || typeof attachment.src === "string") {
+                return {
+                    url: attachment.url || attachment.src,
+                    name: attachment.name || "",
+                    type: attachment.type || ""
+                };
+            }
+            return null;
+        }).filter(Boolean);
+
+        if (!attachments.length) {
+            mediaBox.innerHTML = '<div class="detail-empty">برای این مورد عکس یا ویدئویی بارگذاری نشده است.</div>';
+        } else {
+            const count = document.createElement("div");
+            count.className = "detail-media-count";
+            count.textContent = "تعداد فایل‌های پیوست: " + attachments.length;
+            count.style.gridColumn = "1 / -1";
+            mediaBox.appendChild(count);
+
+            attachments.forEach((attachment, index) => {
+                const item = document.createElement("div");
+                item.className = "detail-media-item";
+
+                const url = attachment.url || URL.createObjectURL(attachment.blob);
+                const type = attachment.type || attachment.blob?.type || "";
+                const filename = attachment.name || ("فایل پیوست " + (index + 1));
+                let media;
+
+                if (type.startsWith("video/") || /\.(mp4|webm|ogg|mov|m4v)$/i.test(filename)) {
+                    media = document.createElement("video");
+                    media.controls = true;
+                    media.preload = "metadata";
+                    media.src = url;
+                } else if (type.startsWith("image/") || /\.(png|jpe?g|gif|webp|bmp|avif)$/i.test(filename) || attachment.blob?.type?.startsWith("image/")) {
+                    media = document.createElement("img");
+                    media.alt = filename || ("تصویر " + (index + 1));
+                    media.loading = "eager";
+                    media.src = url;
+                    media.style.cursor = "zoom-in";
+                    media.onclick = (event) => {
+                        event.stopPropagation();
+                        openImageLightbox(url);
+                    };
+                } else {
+                    media = document.createElement("a");
+                    media.href = url;
+                    media.target = "_blank";
+                    media.rel = "noopener";
+                    media.textContent = filename;
+                    media.style.color = "var(--light)";
+                }
+
+                const label = document.createElement("div");
+                label.className = "detail-media-name";
+                label.textContent = filename;
+                item.append(media, label);
+                mediaBox.appendChild(item);
+            });
+        }
+        document.getElementById("fileDetailsModal").classList.add("show");
+    };
+}
+
+function openPassword() {
+    closeMenu();
+    passwordAction = "upload";
+    document.getElementById("password").value = "";
+    document.getElementById("message").textContent = "";
+    document.getElementById("passwordModal").classList.add("show");
+}
+
+function checkPassword() {
+    const pass = document.getElementById("password").value;
+
+    if(pass === PASSWORD) {
+        closeModal("passwordModal");
+        if(passwordAction === "category") {
+            document.getElementById("newCategory").value = "";
+            document.getElementById("categoryModal").classList.add("show");
+        } else {
+            prepareUpload();
+            document.getElementById("uploadModal").classList.add("show");
+        }
+    } else {
+        document.getElementById("message").textContent = "رمز وارد شده صحیح نیست!";
+    }
+}
+
+function prepareUpload() {
+    const select = document.getElementById("uploadCategory");
+    select.innerHTML = "";
+
+    categories.forEach(category => {
+        const option = document.createElement("option");
+        option.value = category.name;
+        option.textContent = category.name;
+        select.appendChild(option);
+    });
+
+    if(categories.some(c => c.name === currentCategory)) {
+        select.value = currentCategory;
+    }
+}
+
+function uploadFile() {
+    if(!db) {
+        alert("فضای ذخیره‌سازی هنوز آماده نیست.");
+        return;
+    }
+
+    const category = document.getElementById("uploadCategory").value;
+    const name = document.getElementById("fileName").value.trim();
+    const description = document.getElementById("description").value.trim();
+    const selectedFiles = Array.from(document.getElementById("documentInput").files);
+    const msg = document.getElementById("uploadMessage");
+
+    if(!category || !name) {
+         msg.textContent = "انتخاب دسته‌بندی و وارد کردن عنوان فایل الزامی است.";
+         return;
+    }
+
+    // هیچ سقف عددی در برنامه تعیین نشده است؛ ظرفیت واقعی به فضای مرورگر بستگی دارد.
+    const files = selectedFiles.map(file => ({
+        name: file.name,
+        type: file.type,
+        blob: file
+    }));
+
+    const record = {
+        category,
+        name,
+        description,
+        files,
+        date: new Date().toLocaleDateString("fa-IR")
+    };
+
+    const tx = db.transaction("files", "readwrite");
+    tx.objectStore("files").add(record);
+
+    tx.oncomplete = () => {
+        closeModal("uploadModal");
+
+        document.getElementById("fileName").value = "";
+        document.getElementById("description").value = "";
+        document.getElementById("documentInput").value = "";
+        msg.textContent = "";
+
+        if(currentCategory === category) renderFiles();
+
+        alert("فایل‌ها با موفقیت در این دستگاه ذخیره شدند.");
+    };
+
+    tx.onerror = () => {
+        msg.textContent = "ذخیره فایل‌ها ناموفق بود. ممکن است فضای ذخیره‌سازی مرورگر کافی نباشد.";
+    };
+}
+
+function addCategory() {
+    closeMenu();
+    passwordAction = "category";
+    document.getElementById("password").value = "";
+    document.getElementById("message").textContent = "";
+    document.getElementById("passwordModal").classList.add("show");
+    document.getElementById("password").focus();
+}
+
+function saveCategory() {
+    const name = document.getElementById("newCategory").value.trim();
+
+    if(!name) {
+        alert("نام دسته‌بندی را وارد کنید.");
+        return;
+    }
+
+    if(categories.some(c => c.name === name)) {
+        alert("این دسته‌بندی از قبل وجود دارد.");
+        return;
+    }
+
+    categories.push({name,icon:"📁"});
+    saveCategories();
+    closeModal("categoryModal");
+    renderCategories();
+}
+
+function requestDeleteFile(id) {
+    pendingDeleteId = id;
+    document.getElementById("deletePassword").value = "";
+    document.getElementById("deleteMessage").textContent = "";
+    document.getElementById("deletePasswordModal").classList.add("show");
+    document.getElementById("deletePassword").focus();
+}
+
+function cancelDeleteFile() {
+    pendingDeleteId = null;
+    closeModal("deletePasswordModal");
+}
+
+function confirmDeleteFile() {
+    const pass = document.getElementById("deletePassword").value;
+    const message = document.getElementById("deleteMessage");
+
+    if(pass !== PASSWORD) {
+        message.textContent = "رمز واردشده صحیح نیست.";
+        return;
+    }
+
+    if(pendingDeleteId === null || !db) {
+        message.textContent = "امکان حذف این مورد وجود ندارد. دوباره تلاش کنید.";
+        return;
+    }
+
+    const idToDelete = pendingDeleteId;
+    const tx = db.transaction("files", "readwrite");
+    const store = tx.objectStore("files");
+    const deleteRequest = store.delete(idToDelete);
+
+    deleteRequest.onerror = () => {
+        message.textContent = "حذف انجام نشد. دوباره تلاش کنید.";
+    };
+
+    tx.oncomplete = () => {
+        pendingDeleteId = null;
+        closeModal("deletePasswordModal");
+        renderFiles();
+    };
+
+    tx.onerror = () => {
+        message.textContent = "خطا در حذف فایل از حافظه مرورگر.";
+    };
+}
+</script>
 
 </body>
 </html>
+
